@@ -1,0 +1,136 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+
+body {
+  font-family: sans-serif, Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: rgba(34, 34, 34, 0.9);
+  background-color: #fdfdfd;
+  line-height: 1.6;
+  margin: 7px;
+  padding: 7px;
+  word-spacing: 2px;
+
+  
+  background-image: url("pawprint.png");
+  background-repeat: no-repeat;
+  background-position: right center;   
+  background-size: 400px auto;         
+  background-attachment: fixed;        
+  opacity: 1;                          
+}
+
+.dozer {background-color: lightgoldenrodyellow;}
+
+h1 {
+  font-family: "Irish Grover", system-ui, cursive;
+  color: violet;
+  text-align: left;
+  font-size: 36px;
+  margin-top: 20px;
+}
+
+h2 {
+  color: violet;
+  text-transform: uppercase;
+  letter-spacing: 9px;
+  font-size: 18px;
+  margin-top: 25px;
+}
+
+
+h1:first-letter {
+  font-size: 150%;
+  color: orange;
+}
+
+p:first-line {
+  font-style: italic;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+
+a:link {
+  color: orange;
+  text-decoration: none;
+}
+a:visited {
+  color: darkorange;
+  text-decoration: none;
+}
+a:focus {
+  outline: 2px dashed violet;
+}
+a:hover {
+  color: purple;
+  text-decoration: underline;
+}
+a:active {
+  color: red;
+}
+
+
+ul {
+  list-style: none; 
+  padding-left: 3px;  
+}
+
+ul li {
+  position: relative; 
+  padding-left: 50px; 
+  margin-bottom: 6px;
+}
+
+ul li {
+  position: relative; 
+  padding-left: 50px;  
+  margin-bottom: 6px;
+}
+
+ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%); 
+  width: 40px;
+  height: 40px;
+  background-image: url("pawprint.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+ol {
+  list-style-type: decimal-leading-zero;
+  margin-left: 40px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+
+dt {
+  color: orange;
+  font-weight: bold;
+}
+
+
+.newitem strong {
+  color: blue;
+}
+
+#winter {
+  color: lightblue;
+  font-size: 24px;
+}
+
+#info {
+  text-align: center;
+  background: #FFFFFF; 
+  padding: 10px;
+  margin: 20px auto;
+  border-radius: 10px;
+  width: 80%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
